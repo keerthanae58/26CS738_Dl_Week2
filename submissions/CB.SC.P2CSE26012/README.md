@@ -1,8 +1,8 @@
 # Lab 02 – Understanding Learning Through Mathematical Models
 
-**Student Name** — Keerthana E  
-**Roll Number** — CB.SC.P2CSE26012  
-**Course** — 26CS738 Deep Learning
+**Student Name** - Keerthana E  
+**Roll Number** - CB.SC.P2CSE26012  
+**Course** - 26CS738 Deep Learning
 
 ## Implementation
 
